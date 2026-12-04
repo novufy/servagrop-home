@@ -131,7 +131,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 /* ---------- HERO ---------- */
 .hero{position:relative;height:clamp(35rem,55.6vw,50rem);overflow:hidden;border-radius:0 0 clamp(48px,6.7vw,96px) 0;background:#3a5a2a}
 .hero .bg{position:absolute;inset:0}
-.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero .bg img,.hero .bg video{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(10,25,8,.45) 100%);pointer-events:none}
 .hero .hin{position:absolute;inset:auto 0 clamp(5rem,7.8vw,8rem) 0;z-index:2}
 .hero .hin .wrap{display:flex;align-items:flex-end;justify-content:space-between;gap:var(--s-3)}
@@ -502,7 +502,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 <main id="top">
 <!-- HERO -->
 <section class="hero" aria-label="Inicio">
-  <div class="bg" data-hero-bg><img src="img/hero.jpg" alt="Lote de maní en Hernando al atardecer" fetchpriority="high"></div>
+  <div class="bg" data-hero-bg><video autoplay muted loop playsinline preload="auto" poster="img/hero_poster.jpg" aria-label="Siembra de maní en campos de Córdoba, vista aérea"><source src="img/hero_m.mp4" type="video/mp4" media="(max-width:900px)"><source src="img/hero.mp4" type="video/mp4"></video></div>
   <div class="hin">
     <div class="wrap">
       <h1 data-split><b>Especialistas en maní industrial:</b> del campo argentino al mundo</h1>
@@ -543,7 +543,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
         <div class="tx"><span class="k">Blancheado</span><span class="n" data-count="6500">6.500</span><span class="u">toneladas<br>por mes</span></div></div>
       <div class="tile t-tost" data-tile><div class="ph"><video src="img/tostado.mp4" poster="img/tostado_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video></div>
         <div class="tx"><span class="k">Tostado</span><span class="n" data-count="4300">4.300</span><span class="u">toneladas<br>por mes</span></div></div>
-      <div class="tile t-sel" data-tile><div class="ph"><img src="img/cap_sel.jpg" alt="Cosecha de maní con tractor y tolva" loading="lazy"></div>
+      <div class="tile t-sel" data-tile><div class="ph"><video src="img/seleccion.mp4" poster="img/seleccion_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video></div>
         <div class="tx"><span class="k">Selección</span><span class="n" data-count="14000">14.000</span><span class="u">toneladas<br>por mes</span></div></div>
     </div>
   </div>
@@ -873,7 +873,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
       .from(hdr.querySelector('.bar'),{y:-30,opacity:0,duration:.9},.2)
       .from(w,{yPercent:110,duration:1,stagger:.05},.35)
       .from('.hero .down',{scale:.6,opacity:0,duration:.7,ease:'back.out(1.7)'},.9);
-    gsap.to('[data-hero-bg] img',{yPercent:12,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+    gsap.to('[data-hero-bg] > *',{yPercent:12,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
 
     /* cabezales de sección */
     document.querySelectorAll('[data-head]').forEach(function(h){
@@ -1007,6 +1007,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
   var to; addEventListener('resize',function(){clearTimeout(to);to=setTimeout(fit,100)});
   (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(fit); fit();
 })();
+
+(function(){var v=document.querySelector('[data-hero-bg] video');if(!v)return;if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause()}else{var p=v.play();if(p&&p.catch)p.catch(function(){})}})();
 </script>
 
 </body>
