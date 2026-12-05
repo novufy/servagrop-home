@@ -129,10 +129,10 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .panel .row{display:flex;justify-content:space-between;align-items:center;padding-top:var(--s-2)}
 
 /* ---------- HERO ---------- */
-.hero{position:relative;height:clamp(35rem,55.6vw,50rem);overflow:hidden;border-radius:0 0 clamp(48px,6.7vw,96px) 0;background:#3a5a2a}
+.hero{position:relative;height:clamp(35rem,55.6vw,50rem);overflow:hidden;border-radius:0 0 clamp(48px,6.7vw,96px) 0;background:var(--navy)}
 .hero .bg{position:absolute;inset:0}
 .hero .bg img,.hero .bg video{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(10,25,8,.45) 100%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(4,53,114,.45) 100%);pointer-events:none}
 .hero .hin{position:absolute;inset:auto 0 clamp(5rem,7.8vw,8rem) 0;z-index:2}
 .hero .hin .wrap{display:flex;align-items:flex-end;justify-content:space-between;gap:var(--s-3)}
 .hero h1{max-width:54.5rem;color:#fff;font-size:clamp(2.5rem,5vw,4rem);line-height:1.03;letter-spacing:-.02em;font-weight:300;text-wrap:balance}
@@ -458,7 +458,6 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 }
 
 /* ============ AGRO ============ */
-.pg-agro .hdr .bar{background:rgba(255,255,255,.92)}
 /* hero azul */
 .ag-hero{background:var(--navy);color:#fff;border-radius:0 0 clamp(48px,6.7vw,96px) 0;padding-top:calc(clamp(1rem,3.3vw,3rem) + clamp(4rem,6.1vw,5.5rem) + clamp(3rem,5.6vw,5.25rem));padding-bottom:clamp(3rem,5.8vw,5.25rem)}
 .ag-hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,6.7vw,6rem);align-items:center}
@@ -569,7 +568,10 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 @media (max-width:900px){
   .ag-hero .wrap,.ag-split .row,.ag-traza .row,.ag-zona .row,.ag-bpa .row,.ag-cert .row,.ag-ejes .grid{grid-template-columns:1fr}
   .ag-hero .ph{order:2}
-  .ag-ejes .intro{position:static}
+  .ag-ejes .intro{display:contents}
+  .ag-ejes .intro .head{order:1;margin:0}
+  .ag-ejes .list{order:2;margin:0}
+  .ag-ejes .intro .btn{order:3;justify-self:start;margin-top:var(--s-1)}
   .ag-ejes li{grid-template-columns:8rem 1fr;column-gap:var(--s-3)}
   .ag-etapas .cards{grid-template-columns:1fr;gap:var(--s-5)}
   .ag-etapas .tl{display:none}
@@ -754,7 +756,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
     <div class="txt">
       <div class="head" data-head><h2 class="tag">Certificaciones de campo</h2><h3 class="h2" data-split>Trabajamos bajo estándares internacionales</h3></div>
       <p data-fade>En Servagrop desarrollamos nuestra producción agrícola siguiendo los protocolos de FSA (Farm Sustainability Assessment), que promueven buenas prácticas de agricultura sostenible. De esta manera, validamos nuestros procesos desde el origen y reafirmamos nuestro compromiso con la calidad, la seguridad y la trazabilidad.</p>
-      <div data-fade><a class="btn" href="#" data-nolink>Descubrí nuestras certificaciones</a></div>
+      <div data-fade><a class="btn" href="#" data-nolink>Conocé nuestras certificaciones</a></div>
     </div>
     <div class="ph" data-reveal><video muted loop playsinline preload="metadata" poster="img/ag_cert_poster.jpg" aria-label="Sembradoras trabajando en el lote, vista aérea"><source src="img/ag_cert.mp4" type="video/mp4"></video></div>
   </div>
