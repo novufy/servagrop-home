@@ -276,6 +276,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .in .peanut .circ{position:absolute;z-index:1;left:50%;top:50%;width:clamp(12.5rem,21.2vw,19rem);aspect-ratio:1;border-radius:50%;background:transparent;border:1px solid rgba(255,255,255,.85);transform:translate(-50%,-50%)}
 .in .peanut .nutw{position:absolute;left:50%;top:50%;width:clamp(17.5rem,36vw,32.5rem);aspect-ratio:1;transform:translate(-50%,-44%);pointer-events:none;z-index:2}
 .in .peanut .nut{width:100%;height:100%;max-width:none}
+.in .peanut video.nut{display:block;object-fit:contain}
 .in .right{position:relative;z-index:1;display:flex;flex-direction:column;gap:var(--s-3);align-items:flex-end;padding-right:var(--s-4)}
 .in .bx{position:relative;width:13rem;height:5.5rem;border:1px solid #fff;padding:var(--s-2) var(--s-3);display:flex;align-items:center;font-size:clamp(1rem,1.39vw,1.25rem);line-height:1.2;font-weight:300;text-transform:uppercase}
 .in .bx:nth-child(odd){border-radius:0 16px 0 16px}
@@ -505,7 +506,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 <main id="top">
 <!-- HERO -->
 <section class="hero" aria-label="Inicio">
-  <div class="bg" data-hero-bg><video autoplay muted loop playsinline preload="auto" poster="img/hero_poster.jpg" aria-label="Siembra de maní en campos de Córdoba, vista aérea"><source src="img/hero_m.mp4" type="video/mp4" media="(max-width:900px)"><source src="img/hero.mp4" type="video/mp4"></video></div>
+  <div class="bg" data-hero-bg><video autoplay muted loop playsinline preload="auto" poster="img/header_v2_poster.jpg" aria-label="Recorrido por la producción de Servagrop: campo, planta y procesamiento de maní"><source src="img/header_v2_m.mp4" type="video/mp4" media="(max-width:900px)"><source src="img/header_v2.mp4" type="video/mp4"></video></div>
   <div class="hin">
     <div class="wrap">
       <h1 data-split><b>Especialistas en maní industrial:</b> del campo argentino al mundo</h1>
@@ -698,7 +699,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
           <div class="ln-wrap" aria-hidden="true"><div class="rule"><i></i><b data-draw></b></div></div>
           <div><a class="btn wh" href="#innovacion">Explorá nuestro desarrollo</a></div>
         </div>
-        <div class="peanut" aria-hidden="true"><span class="circ"></span><div class="nutw"><img class="nut" src="img/peanut_rot_21.webp" alt="" loading="lazy"></div></div>
+        <div class="peanut" aria-hidden="true"><span class="circ"></span><div class="nutw"><img class="nut" src="img/mani_giro.webp" alt="" loading="lazy"></div></div>
         <div class="right">
           
           <div class="bx">Mejora<br>continua</div>
@@ -1012,6 +1013,12 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 })();
 
 (function(){if(!matchMedia('(prefers-reduced-motion: reduce)').matches)return;document.querySelectorAll('.tile video').forEach(function(v){v.removeAttribute('autoplay');v.pause()})})();
+(function(){var im=document.querySelector('.peanut img.nut');if(!im)return;var ua=navigator.userAgent;
+var webkit=(/AppleWebKit/.test(ua)&&!/Chrome|Chromium|Edg|OPR|Firefox/.test(ua))||/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+var v=document.createElement('video');if(webkit||!v.canPlayType('video/webm; codecs="vp9"'))return;
+v.className='nut';v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('muted','');v.setAttribute('playsinline','');v.setAttribute('aria-hidden','true');v.preload='metadata';v.src='img/mani_giro.webm';
+im.replaceWith(v);if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})},{rootMargin:'200px'}).observe(v)})();
 (function(){var v=document.querySelector('[data-hero-bg] video');if(!v)return;if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause()}else{var p=v.play();if(p&&p.catch)p.catch(function(){})}})();
 </script>
 
