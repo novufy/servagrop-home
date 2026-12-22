@@ -1,0 +1,74 @@
+<ng-template #langSwitch>
+    <div class="lang" role="group" [attr.aria-label]="'header.lang' | transloco">
+        <span class="th"></span>
+        @for (l of langs; track l.code; let j = $index) {
+        <button type="button" [attr.aria-pressed]="lang() === j" (click)="setLang(j)">{{ l.label }}</button>
+        }
+    </div>
+</ng-template>
+
+<header class="hdr" id="hdr" [class.sc]="scrolled()">
+    <div class="wrap">
+        <div class="bar">
+            <a class="logo" href="/" [attr.aria-label]="'header.logo' | transloco"><svg viewBox="0 0 160 32"
+                    aria-hidden="true">
+                    <use href="#i-logo" />
+                </svg></a>
+
+            <nav class="nav" [attr.aria-label]="'header.nav' | transloco">
+                @for (g of groups; track g.key; let i = $index) {
+                <div class="dd">
+                    <button class="ddb" type="button" [attr.aria-expanded]="openDd() === i"
+                        [attr.aria-controls]="'dd' + i" (click)="toggleDd(i, $event)">{{ 'nav.' + g.key + '.title' |
+                        transloco }} <svg aria-hidden="true">
+                            <use href="#i-chev" />
+                        </svg></button>
+                    <div class="ddm" [id]="'dd' + i" [hidden]="openDd() !== i">
+                        @for (l of g.links; track l.key) {
+                        <a [routerLink]="link(l)" (click)="onLink($event, l)">{{
+                            'nav.' + g.key + '.' + l.key | transloco }}</a>
+                        }
+                    </div>
+                </div>
+                }
+                @for (l of singles; track l.key) {
+                <a [routerLink]="link(l)" (click)="onLink($event, l)">{{ 'nav.' +
+                    l.key | transloco }}</a>
+                }
+            </nav>
+
+            <div class="acts">
+                <ng-container *ngTemplateOutlet="langSwitch" />
+                <a class="cta-c" href="#" (click)="$event.preventDefault()">{{ 'nav.contacto' | transloco }}</a>
+            </div>
+
+            <button class="burger" type="button" [attr.aria-expanded]="menuOpen()" aria-controls="panel"
+                [attr.aria-label]="(menuOpen() ? 'header.closeMenu' : 'header.openMenu') | transloco"
+                (click)="toggleMenu($event)"><i></i><i></i><i></i></button>
+        </div>
+
+        <div class="panel" id="panel" [hidden]="!menuOpen()" (click)="onPanelClick($event)">
+            @for (g of groups; track g.key; let i = $index) {
+            <button class="pb" type="button" [attr.aria-expanded]="subOpen().has(i)" [attr.aria-controls]="'pd' + i"
+                (click)="toggleSub(i, $event)">{{ 'nav.' + g.key + '.title' | transloco }} <svg width="14" height="9"
+                    aria-hidden="true">
+                    <use href="#i-chev" />
+                </svg></button>
+            <div class="sub" [id]="'pd' + i" [hidden]="!subOpen().has(i)">
+                @for (l of g.links; track l.key) {
+                <a [routerLink]="link(l)" (click)="onLink($event, l)">{{ 'nav.' +
+                    g.key + '.' + l.key | transloco }}</a>
+                }
+            </div>
+            }
+            @for (l of singles; track l.key) {
+            <a class="l" [routerLink]="link(l)" (click)="onLink($event, l)">{{
+                'nav.' + l.key | transloco }}</a>
+            }
+            <div class="row">
+                <ng-container *ngTemplateOutlet="langSwitch" />
+                <a class="cta-c" href="#" (click)="$event.preventDefault()">{{ 'nav.contacto' | transloco }}</a>
+            </div>
+        </div>
+    </div>
+</header>

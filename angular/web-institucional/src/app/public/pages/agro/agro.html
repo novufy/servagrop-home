@@ -1,0 +1,156 @@
+@for (l of [lang()]; track l) {
+<div id="top">
+
+<!-- HERO -->
+<section class="ag-hero" aria-label="Agro">
+  <div class="wrap">
+    <div class="txt">
+      <h1 data-split>{{ 'agro.hero.title' | transloco }}</h1>
+      <p data-fade>{{ 'agro.hero.text' | transloco }}</p>
+    </div>
+    <div class="ph" data-reveal><video autoplay muted loop playsinline preload="auto" poster="/img/ag_hero_poster.jpg" [attr.aria-label]="'agro.hero.video' | transloco"><source src="/img/ag_hero.mp4" type="video/mp4"></video></div>
+  </div>
+</section>
+
+<!-- CUATRO EJES (opción A) -->
+<section class="sec ag-ejes" id="ejes">
+  <div class="wrap grid">
+    <div class="intro">
+      <div class="head" data-head><h2 class="tag" [innerHTML]="'agro.ejes.tag' | transloco"></h2><h3 class="h2" data-split>{{ 'agro.ejes.title' | transloco }}</h3></div>
+      <a class="btn" href="https://wa.me/5493534261700" target="_blank" rel="noopener" data-fade><svg aria-hidden="true"><use href="#i-wsp"/></svg>{{ 'contacto.agro.cta' | transloco }}</a>
+    </div>
+    <ol class="list">
+      <li><div class="ph"><img src="/img/po1.jpg" [alt]="'agro.ejes.1.alt' | transloco" loading="lazy"></div><div class="tx"><h4>{{ 'agro.ejes.1.title' | transloco }}</h4><p>{{ 'agro.ejes.1.text' | transloco }}</p></div></li>
+      <li><div class="ph"><img src="/img/po2.jpg" [alt]="'agro.ejes.2.alt' | transloco" loading="lazy"></div><div class="tx"><h4>{{ 'agro.ejes.2.title' | transloco }}</h4><p>{{ 'agro.ejes.2.text' | transloco }}</p></div></li>
+      <li><div class="ph"><img src="/img/po3.jpg" [alt]="'agro.ejes.3.alt' | transloco" loading="lazy"></div><div class="tx"><h4>{{ 'agro.ejes.3.title' | transloco }}</h4><p>{{ 'agro.ejes.3.text' | transloco }}</p></div></li>
+      <li><div class="ph"><img src="/img/po4.jpg" [alt]="'agro.ejes.4.alt' | transloco" loading="lazy"></div><div class="tx"><h4>{{ 'agro.ejes.4.title' | transloco }}</h4><p>{{ 'agro.ejes.4.text' | transloco }}</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- SEMILLA -->
+<section class="sec ag-split ag-semilla" id="semilla">
+  <div class="wrap row">
+    <div class="txt">
+      <div class="head" data-head><h2 class="tag">{{ 'agro.semilla.tag' | transloco }}</h2><h3 class="h2" data-split>{{ 'agro.semilla.title' | transloco }}</h3></div>
+      <div class="body" data-fade>
+        <p>{{ 'agro.semilla.p1' | transloco }}</p>
+        <p>{{ 'agro.semilla.p2' | transloco }}</p>
+      </div>
+    </div>
+    <div class="pea" data-fade><video autoplay muted loop playsinline preload="metadata" poster="/img/ag_semilla_poster.jpg" [attr.aria-label]="'agro.semilla.video' | transloco"><source src="/img/ag_semilla.mp4" type="video/mp4"></video></div>
+  </div>
+</section>
+
+<!-- TRES ETAPAS -->
+<section class="sec ag-etapas" id="etapas">
+  <div class="wrap">
+    <div class="head c" data-head><h2 class="tag">{{ 'agro.etapas.tag' | transloco }}</h2><h3 class="h2" data-split>{{ 'agro.etapas.title' | transloco }}</h3></div>
+    <div class="track">
+      <div class="tl"><span class="ln"></span><div class="dots"><i></i><i></i><i></i></div></div>
+      <div class="cards">
+        <article class="card"><div class="ph"><img src="/img/ag_siembra.jpg" [alt]="'agro.etapas.1.alt' | transloco" loading="lazy"></div><h4 class="lb">{{ 'agro.etapas.1.title' | transloco }}</h4><p>{{ 'agro.etapas.1.text' | transloco }}</p></article>
+        <article class="card"><div class="ph"><img src="/img/ag_supervision.jpg" [alt]="'agro.etapas.2.alt' | transloco" loading="lazy"></div><h4 class="lb">{{ 'agro.etapas.2.title' | transloco }}</h4><p>{{ 'agro.etapas.2.text' | transloco }}</p></article>
+        <article class="card"><div class="ph"><img src="/img/ag_cosecha.jpg" [alt]="'agro.etapas.3.alt' | transloco" loading="lazy"></div><h4 class="lb">{{ 'agro.etapas.3.title' | transloco }}</h4><p>{{ 'agro.etapas.3.text' | transloco }}</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ASISTENCIA TÉCNICA -->
+<section class="sec ag-asist" id="asistencia">
+  <div class="wrap">
+    <div class="box">
+      <div class="ph" data-parallax><img src="/img/ag_asistencia.jpg" [alt]="'agro.asistencia.alt' | transloco" loading="lazy"></div>
+      <div class="head" data-head><h2 class="tag">{{ 'agro.asistencia.tag' | transloco }}</h2><h3 class="h2" data-split>{{ 'agro.asistencia.title' | transloco }}</h3></div>
+      <div class="body" data-fade>
+        <p>{{ 'agro.asistencia.p1' | transloco }}</p>
+        <p>{{ 'agro.asistencia.p2' | transloco }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ZONA PRODUCTIVA -->
+<section class="sec ag-zona" id="zona">
+  <div class="wrap row">
+    <div class="mapc" data-fade><svg class="cline" aria-hidden="true"><path/></svg><img src="/img/ag_mapa.svg" [alt]="'agro.zona.alt' | transloco" loading="lazy"></div>
+    <div class="txt">
+      <div class="head" data-head><h2 class="tag">{{ 'agro.zona.tag' | transloco }}</h2><h3 class="h2" data-split>{{ 'agro.zona.title' | transloco }}</h3></div>
+      <p data-fade>{{ 'agro.zona.text' | transloco }}</p>
+      <ul class="prov" data-fade><li>Córdoba</li><li>La Pampa</li><li>Buenos Aires</li><li>San Luis</li><li>Santiago del Estero</li><li>Santa Fe</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- TRAZABILIDAD -->
+<section class="sec ag-split ag-traza" id="trazabilidad">
+  <div class="wrap row">
+    <div class="txt">
+      <div class="head" data-head><h2 class="tag">{{ 'agro.traza.tag' | transloco }}</h2><h3 class="h2" data-split>{{ 'agro.traza.title' | transloco }}</h3></div>
+      <div class="body" data-fade><p>{{ 'agro.traza.text' | transloco }}</p></div>
+    </div>
+    <div class="ph" data-reveal><img src="/img/ag_trazabilidad.jpg" [alt]="'agro.traza.alt' | transloco" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- BUENAS PRÁCTICAS -->
+<section class="sec ag-bpa" id="practicas">
+  <div class="wrap row">
+    <div class="ph" data-reveal><div class="zm"><img src="/img/ag_practicas.jpg" [alt]="'agro.bpa.alt' | transloco" loading="lazy"></div></div>
+    <div class="card">
+      <div class="head" data-head><h2 class="tag">{{ 'agro.bpa.tag' | transloco }}</h2><h3 class="h2" data-split>{{ 'agro.bpa.title' | transloco }}</h3></div>
+      <div class="body" data-fade>
+        <p>{{ 'agro.bpa.p1' | transloco }}</p>
+        <p>{{ 'agro.bpa.p2' | transloco }}</p>
+      </div>
+      <div data-fade><a class="btn wh" href="#" data-nolink>{{ 'agro.bpa.cta' | transloco }}</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICACIONES DE CAMPO -->
+<section class="sec ag-cert" id="certificaciones">
+  <div class="wrap row">
+    <div class="txt">
+      <div class="head" data-head><h2 class="tag">{{ 'agro.cert.tag' | transloco }}</h2><h3 class="h2" data-split>{{ 'agro.cert.title' | transloco }}</h3></div>
+      <p data-fade>{{ 'agro.cert.text' | transloco }}</p>
+      <div data-fade><a class="btn" href="#" data-nolink>{{ 'agro.cert.cta' | transloco }}</a></div>
+    </div>
+    <div class="ph" data-reveal><video muted loop playsinline preload="metadata" poster="/img/ag_cert_poster.jpg" [attr.aria-label]="'agro.cert.video' | transloco"><source src="/img/ag_cert.mp4" type="video/mp4"></video></div>
+  </div>
+</section>
+
+<!-- FORMULARIO -->
+<section class="sec ag-form" id="formulario" [attr.aria-label]="'agro.form.label' | transloco">
+  <div class="wrap">
+    <div class="head c" data-head><h2 class="tag">{{ 'agro.form.tag' | transloco }}</h2><h3 class="h2" data-split>{{ 'agro.form.title' | transloco }}</h3></div>
+    <p class="intro" data-fade>{{ 'agro.form.intro' | transloco }}</p>
+    <form class="frm" novalidate data-fade>
+      <label><span>{{ 'agro.form.nombre' | transloco }}</span><input type="text" name="nombre" autocomplete="name" required></label>
+      <label><span>{{ 'agro.form.empresa' | transloco }}</span><input type="text" name="empresa" autocomplete="organization"></label>
+      <label><span>{{ 'agro.form.telefono' | transloco }}</span><input type="tel" name="telefono" autocomplete="tel"></label>
+      <label><span>{{ 'agro.form.email' | transloco }}</span><input type="email" name="email" autocomplete="email" required></label>
+      <label><span>{{ 'agro.form.pais' | transloco }}</span><input type="text" name="pais" autocomplete="country-name"></label>
+      <label><span>{{ 'agro.form.provincia' | transloco }}</span><input type="text" name="provincia" autocomplete="address-level1"></label>
+      <label><span>{{ 'agro.form.localidad' | transloco }}</span><input type="text" name="localidad" autocomplete="address-level2"></label>
+      <label class="sel"><span>{{ 'agro.form.producto' | transloco }}</span><select name="producto" required><option value="" disabled selected>{{ 'agro.form.elegir' | transloco }}</option><option value="Blancheado">{{ 'agro.form.prod.blancheado' | transloco }}</option><option value="Crudo">{{ 'agro.form.prod.crudo' | transloco }}</option><option value="Frito sin piel">{{ 'agro.form.prod.frito_sin_piel' | transloco }}</option><option value="Maní grana">{{ 'agro.form.prod.mani_grana' | transloco }}</option><option value="Pasta de maní">{{ 'agro.form.prod.pasta_de_mani' | transloco }}</option><option value="Tostado">{{ 'agro.form.prod.tostado' | transloco }}</option><option value="Otro">{{ 'agro.form.prod.otro' | transloco }}</option></select></label>
+      <label class="full"><span>{{ 'agro.form.mensaje' | transloco }}</span><textarea name="mensaje" rows="6"></textarea></label>
+      <div class="full foot">
+        <div class="rc"><div class="g-recaptcha" data-sitekey="6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI"></div><div class="captcha" aria-hidden="true"><i></i><span>{{ 'agro.form.captcha' | transloco }}</span><b>reCAPTCHA</b></div></div>
+        <button class="btn" type="submit">{{ 'agro.form.enviar' | transloco }}</button>
+      </div>
+      <p class="full ok" role="status" hidden>{{ 'agro.form.ok' | transloco }}</p>
+    </form>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="sec ct ag-ct" id="contacto">
+  <div class="wrap grid">
+    <div class="c f" data-card><h3>{{ 'contacto.comercial.title' | transloco }}</h3><a class="btn" href="https://wa.me/5493534786190" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wsp"/></svg>{{ 'contacto.comercial.cta' | transloco }}</a></div>
+    <div class="c o" data-card><h3>{{ 'contacto.agro.title' | transloco }}</h3><a class="btn" href="https://wa.me/5493534261700" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wsp"/></svg>{{ 'contacto.agro.cta' | transloco }}</a></div>
+  </div>
+</section>
+</div>
+}

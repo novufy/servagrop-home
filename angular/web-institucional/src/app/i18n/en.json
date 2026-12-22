@@ -1,0 +1,386 @@
+{
+  "calidad": {
+    "cta": "Explore our certifications",
+    "glutenFree": "Gluten free",
+    "list": "Certifications",
+    "tag": "Certified quality",
+    "title": "Standards that back our peanuts worldwide"
+  },
+  "capacidad": {
+    "acopio": {
+      "k": "Storage",
+      "n": "140,000",
+      "u": "tonnes of<br>in-shell peanuts"
+    },
+    "blanch": {
+      "alt": "Blanched peanuts",
+      "k": "Blanching",
+      "n": "6,500"
+    },
+    "label": "Capacity and scale",
+    "perMonth": "tonnes<br>per month",
+    "seleccion": {
+      "k": "Selection",
+      "n": "14,000"
+    },
+    "tostado": {
+      "k": "Roasting",
+      "n": "4,300"
+    }
+  },
+  "contacto": {
+    "agro": {
+      "cta": "Talk to a specialist",
+      "title": "Agro contact"
+    },
+    "comercial": {
+      "cta": "Let's talk",
+      "title": "Sales contact"
+    },
+    "trabajo": {
+      "cta": "See our open positions",
+      "title": "Work with us"
+    }
+  },
+  "footer": {
+    "address": "SERVAGROP HDO S.A.<br>Provincial Route No. 10, Km 210, Hernando, Córdoba<br>(+54-353) 4960348 / 4962660<br>servagrop@servagrop.com.ar",
+    "legal": {
+      "ethics": "Code of ethics",
+      "legal": "Legal",
+      "quality": "Quality policies",
+      "where": "Where we are"
+    },
+    "logo": "Servagrop, back to top",
+    "offices": "Sales offices: Rivadavia 913, General Villegas, Buenos Aires"
+  },
+  "header": {
+    "closeMenu": "Close menu",
+    "lang": "Language",
+    "logo": "Servagrop, home",
+    "nav": "Main",
+    "openMenu": "Open menu"
+  },
+  "hernando": {
+    "alt": "Night view of the plant in Hernando",
+    "cta": "Discover our story",
+    "jobs": {
+      "post": "direct<br>jobs",
+      "pre": "Over"
+    },
+    "mapAlt": "Map of the provinces where Servagrop operates",
+    "monumentAlt": "Peanut monument in Hernando",
+    "provinces": {
+      "post": "provinces",
+      "pre": "Presence in"
+    },
+    "tag": "Peanut region",
+    "title": "Hernando, National Peanut Capital"
+  },
+  "hero": {
+    "down": "Scroll down to Integrated model",
+    "label": "Home",
+    "title": "<b>Industrial peanut specialists:</b> from Argentine fields to the world",
+    "video": "Tour of Servagrop's production: farm, plant and peanut processing"
+  },
+  "innovacion": {
+    "box1": "Continuous<br>improvement",
+    "box2": "Technological<br>control",
+    "box3": "Applied<br>research",
+    "cta": "Explore our development",
+    "intro": "Our approach combines applied research, technological control and continuous process improvement to develop solutions that contribute to safe, high-quality food.",
+    "tag": "Innovation (R&D&I)",
+    "title": "Continuous development in the peanut industry"
+  },
+  "mercados": {
+    "cta": "Explore our markets",
+    "map": "Map of the more than 30 countries Servagrop exports to",
+    "tag": "Scale and export",
+    "title": "More than<br>30 countries across<br>5 continents"
+  },
+  "modelo": {
+    "card1": {
+      "alt": "Peanut planting at sunset",
+      "label": "Supervised agricultural production"
+    },
+    "card2": {
+      "alt": "Worker on a processing line",
+      "label": "Industrial processing"
+    },
+    "card3": {
+      "alt": "Quality control at the roaster",
+      "label": "Quality control and certifications"
+    },
+    "card4": {
+      "alt": "Truck at the storage plant",
+      "label": "Logistics and export"
+    },
+    "card5": {
+      "alt": "Forklift with big bags in a warehouse",
+      "label": "International sales"
+    },
+    "cta": "Discover our integrated model",
+    "dots": "Model stages",
+    "stage1": "Stage 1",
+    "stage2": "Stage 2",
+    "stage3": "Stage 3",
+    "stage4": "Stage 4",
+    "stage5": "Stage 5",
+    "tag": "Integrated model",
+    "title": "An integrated model,<br>from seed to market"
+  },
+  "nav": {
+    "comercializacion": {
+      "mercados": "Markets and logistics",
+      "oddis": "Oddi’s",
+      "productos": "Our products",
+      "title": "Sales"
+    },
+    "contacto": "Contact",
+    "mas": {
+      "title": "More"
+    },
+    "prensa": "Press room",
+    "produccion": {
+      "agro": "Agro",
+      "elaboracion": "Processing",
+      "industria": "Industry",
+      "title": "Production"
+    },
+    "servagrop": {
+      "empresa": "The company",
+      "mani": "Peanuts",
+      "noticias": "News",
+      "title": "Servagrop"
+    },
+    "sustentabilidad": "Sustainability",
+    "trabajo": "Work with us"
+  },
+  "noticias": {
+    "cta": "Visit our news",
+    "item1": {
+      "alt": "Peanut paste in production"
+    },
+    "item2": {
+      "alt": "In-shell peanuts"
+    },
+    "item3": {
+      "alt": "Growing peanut crop"
+    },
+    "more": "READ MORE",
+    "placeholder": {
+      "date": "[Date]",
+      "excerpt": "Article summary. Filled in automatically with the latest posts.",
+      "title1": "[News headline 1]",
+      "title2": "[News headline 2]",
+      "title3": "[News headline 3]"
+    },
+    "title": "Latest news"
+  },
+  "oddis": {
+    "cta": "Meet Oddi’s Nuts",
+    "label": "Oddi's peanut paste jars",
+    "title": "Oddi’s Nuts, made at our plant in Hernando."
+  },
+  "origen": {
+    "card1": {
+      "alt": "Peanut leaves",
+      "title": "Partnered plantings"
+    },
+    "card2": {
+      "alt": "Technician in a big-bag warehouse",
+      "title": "Technical assistance"
+    },
+    "card3": {
+      "alt": "Peanut field",
+      "title": "Crop rotation"
+    },
+    "card4": {
+      "alt": "Truck at the plant",
+      "title": "Guaranteed commercial outlet"
+    },
+    "cta": "Discover our production process",
+    "cta2": "Grow with us",
+    "intro": "We develop peanut production schemes together with growers, combining technical planning, precise monitoring and industrial backing to ensure quality and predictability across the entire chain.",
+    "tag": "Production at origin",
+    "title": "Peanut production in Argentina with agronomic planning"
+  },
+  "productos": {
+    "blanch": {
+      "alt": "Blanched peanuts in a bowl",
+      "label": "Blanched peanuts"
+    },
+    "crudo": {
+      "alt": "Raw peanuts in a bowl",
+      "label": "Raw peanuts"
+    },
+    "cta": "Explore our products",
+    "frito": {
+      "alt": "Fried peanuts in a bowl",
+      "label": "Fried peanuts"
+    },
+    "grana": {
+      "alt": "Peanut granules in a bowl",
+      "label": "Peanut granules"
+    },
+    "intro": "We offer industrial peanuts in several formats, tailored to the requirements of domestic and international customers.",
+    "manteca": {
+      "alt": "Jar of peanut butter",
+      "label": "Peanut butter"
+    },
+    "pasta": {
+      "alt": "Jar of peanut paste",
+      "label": "Peanut paste"
+    },
+    "tag": "Our products",
+    "title": "Industrial solutions<br>in peanuts",
+    "tostado": {
+      "alt": "Roasted peanuts in a bowl",
+      "label": "Roasted peanuts"
+    }
+  },
+  "sustentabilidad": {
+    "cta": "Discover our commitment",
+    "item1": "Crop rotation and regenerative agriculture",
+    "item2": "Biomass energy (peanut shells)",
+    "item3": "4R nutrient management",
+    "item4": "Carbon footprint measurement",
+    "tag": "Integrated sustainability",
+    "title": "Responsible, sustainable production at every stage"
+  },
+  "agro": {
+    "hero": {
+      "title": "Peanut production at origin with agricultural planning",
+      "text": "We develop peanut planting programs together with growers: we combine technical planning, precise monitoring and industrial backing to ensure quality and predictability across the entire production chain.",
+      "video": "Hands in the soil and a peanut seed in the furrow"
+    },
+    "ejes": {
+      "tag": "How do we work<br> with peanut growers?",
+      "title": "Our work rests on four fundamental pillars",
+      "1": {
+        "alt": "Growing peanut plant",
+        "title": "Joint plantings",
+        "text": "We grow on our own and leased land, developing a joint planting program under strategic, comprehensive technical planning."
+      },
+      "2": {
+        "alt": "Agronomist in a peanut warehouse",
+        "title": "Technical assistance",
+        "text": "Teams of agronomists support every season, from planning through harvest."
+      },
+      "3": {
+        "alt": "Peanut field at sunset",
+        "title": "Crop rotation",
+        "text": "It is a core practice of our production system: we protect soil quality and sustain efficiency over time."
+      },
+      "4": {
+        "alt": "Truck at a storage plant",
+        "title": "Secured commercial destination",
+        "text": "The peanuts feed into our logistics chain: our own sorting plants, blanching, roasting and processing. We also have the capacity to store 140,000 tonnes of peanuts."
+      }
+    },
+    "semilla": {
+      "tag": "Seed as the source of quality",
+      "title": "The quality of the final product starts with the seed",
+      "p1": "Excellence begins with our own seed and continues with the choice of the best soils to ensure maximum efficiency. We work with varieties selected for their yield, health and industrial performance.",
+      "p2": "The choice and handling of the seed determine uniformity, stability and quality at every stage of the process.",
+      "video": "In-shell peanuts and kernels slowly rotating"
+    },
+    "etapas": {
+      "tag": "From planting to harvest, with our own resources",
+      "title": "Three stages, with the company's own crews and machinery",
+      "1": {
+        "alt": "Tractor planting at sunset",
+        "title": "Planting",
+        "text": "Carried out, along with the care of the crops, with our own machinery on fields in Argentina's humid pampas."
+      },
+      "2": {
+        "alt": "Agronomists walking a field",
+        "title": "Supervision",
+        "text": "The plantings are overseen by Servagrop agronomists."
+      },
+      "3": {
+        "alt": "Peanut harvest with our own machinery",
+        "title": "Harvest",
+        "text": "Carried out with state-of-the-art machinery, operated by specialized technicians and mechanical engineers."
+      }
+    },
+    "asistencia": {
+      "alt": "Servagrop technicians measuring the planting in the field at sunset",
+      "tag": "Technical assistance",
+      "title": "We support every stage of the crop",
+      "p1": "Our team of agronomists supports every season, from planting planning through harvest. We continuously assess soil conditions, weather and crop development to ensure quality production.",
+      "p2": "This monitoring lets us make decisions in real time, optimizing yield and ensuring the quality of our products at origin."
+    },
+    "zona": {
+      "alt": "Map of Argentina showing the 6 provinces where Servagrop produces",
+      "tag": "Growing area",
+      "title": "Peanut-growing region",
+      "text": "The growing area is centered on Argentina's peanut basin. Servagrop has production in 6 provinces:"
+    },
+    "traza": {
+      "tag": "Traceability at origin",
+      "title": "We identify and monitor from planting",
+      "text": "We identify and monitor every lot from planting to the final product, recording every stage of the production process. This ensures compliance with the technical, sanitary and commercial requirements of demanding international markets.",
+      "alt": "Planting furrow with peanut seeds placed one by one"
+    },
+    "bpa": {
+      "alt": "Peanut field growing",
+      "tag": "Good agricultural practices",
+      "title": "We produce responsibly, with an eye on the future",
+      "p1": "We implement good agricultural practices that combine productive efficiency with care for the environment. Through crop rotation, responsible input management and the application of techniques, we preserve soil quality and natural resources. In this way, we aim to ensure efficient, consistent and sustainable production over time.",
+      "p2": "Learn more about our regenerative agriculture and cover crop practices:",
+      "cta": "Go to Sustainability"
+    },
+    "cert": {
+      "tag": "Field certifications",
+      "title": "We work to international standards",
+      "text": "At Servagrop we carry out our agricultural production following the FSA (Farm Sustainability Assessment) protocols, which promote good sustainable farming practices. In this way, we validate our processes from the source and reaffirm our commitment to quality, safety and traceability.",
+      "cta": "Learn about our certifications",
+      "video": "Planters working in the field, aerial view"
+    },
+    "form": {
+      "label": "Contact form",
+      "tag": "Agro contact",
+      "title": "Let's talk about your next season",
+      "intro": "Fill in the form and our specialized team will get in touch with you to answer your inquiry.",
+      "nombre": "Full name",
+      "empresa": "Company",
+      "telefono": "Phone",
+      "email": "Email",
+      "pais": "Country",
+      "provincia": "Province / State",
+      "localidad": "City",
+      "producto": "Product type",
+      "elegir": "Select a product",
+      "mensaje": "Message",
+      "captcha": "I'm not a robot",
+      "enviar": "Send form",
+      "ok": "Thank you! We received your inquiry and will contact you shortly.",
+      "prod": {
+        "blancheado": "Blanched",
+        "crudo": "Raw",
+        "frito_sin_piel": "Fried, skinless",
+        "mani_grana": "Grana peanuts",
+        "pasta_de_mani": "Peanut butter",
+        "tostado": "Roasted",
+        "otro": "Other"
+      }
+    }
+  },
+  "seo": {
+    "home": {
+      "title": "Servagrop | Industrial peanut specialists",
+      "description": "Servagrop: industrial peanut specialists. From Argentine fields to the world, with supervised production, industrial processing, certified quality and exports to over 30 countries.",
+      "keywords": ""
+    },
+    "agro": {
+      "title": "Peanut production at origin | Servagrop",
+      "description": "Joint plantings, technical assistance and traceability from the field. Learn how Servagrop grows peanuts alongside growers in 6 Argentine provinces.",
+      "keywords": "peanut production, peanut planting, peanut growers, peanut farming Argentina"
+    },
+    "industria": {
+      "title": "Industrial peanut processing in Argentina | Servagrop",
+      "description": "Peanut sorting, blanching and roasting plants in Hernando. Discover our installed capacity, quality control processes and Servagrop certifications.",
+      "keywords": "peanut processing plant, peanut sorting, peanut blanching"
+    }
+  }
+}

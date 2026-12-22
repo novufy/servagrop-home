@@ -1,0 +1,386 @@
+{
+  "calidad": {
+    "cta": "Explorá nuestras certificaciones",
+    "glutenFree": "Sin gluten",
+    "list": "Certificaciones",
+    "tag": "Calidad certificada",
+    "title": "Estándares que respaldan nuestro maní en el mundo"
+  },
+  "capacidad": {
+    "acopio": {
+      "k": "Acopio",
+      "n": "140.000",
+      "u": "toneladas de<br>maní en caja"
+    },
+    "blanch": {
+      "alt": "Maní blancheado",
+      "k": "Blancheado",
+      "n": "6.500"
+    },
+    "label": "Capacidad y escala",
+    "perMonth": "toneladas<br>por mes",
+    "seleccion": {
+      "k": "Selección",
+      "n": "14.000"
+    },
+    "tostado": {
+      "k": "Tostado",
+      "n": "4.300"
+    }
+  },
+  "contacto": {
+    "agro": {
+      "cta": "Hablá con un especialista",
+      "title": "Contacto agro"
+    },
+    "comercial": {
+      "cta": "Hablemos",
+      "title": "Contacto comercial"
+    },
+    "trabajo": {
+      "cta": "Conocé las búsquedas abiertas",
+      "title": "Trabajá con nosotros"
+    }
+  },
+  "footer": {
+    "address": "SERVAGROP HDO S.A.<br>Ruta Provincial N° 10 Km 210, Hernando, Córdoba<br>(+54-353) 4960348 / 4962660<br>servagrop@servagrop.com.ar",
+    "legal": {
+      "ethics": "Código ético",
+      "legal": "Legales",
+      "quality": "Políticas de calidad",
+      "where": "¿Dónde estamos?"
+    },
+    "logo": "Servagrop, volver arriba",
+    "offices": "Oficinas comerciales: Rivadavia 913, General Villegas, Buenos Aires"
+  },
+  "header": {
+    "closeMenu": "Cerrar menú",
+    "lang": "Idioma",
+    "logo": "Servagrop, inicio",
+    "nav": "Principal",
+    "openMenu": "Abrir menú"
+  },
+  "hernando": {
+    "alt": "Vista nocturna de la planta en Hernando",
+    "cta": "Descubrí nuestra historia",
+    "jobs": {
+      "post": "empleos<br>directos",
+      "pre": "+ de"
+    },
+    "mapAlt": "Mapa de las provincias donde produce Servagrop",
+    "monumentAlt": "Monumento al maní en Hernando",
+    "provinces": {
+      "post": "provincias",
+      "pre": "Presencia en"
+    },
+    "tag": "Región manisera",
+    "title": "Hernando, Capital Nacional del maní"
+  },
+  "hero": {
+    "down": "Bajar a Modelo integrado",
+    "label": "Inicio",
+    "title": "<b>Especialistas en maní industrial:</b> del campo argentino al mundo",
+    "video": "Recorrido por la producción de Servagrop: campo, planta y procesamiento de maní"
+  },
+  "innovacion": {
+    "box1": "Mejora<br>continua",
+    "box2": "Control<br>tecnológico",
+    "box3": "Investigación<br>aplicada",
+    "cta": "Explorá nuestro desarrollo",
+    "intro": "Nuestro enfoque combina investigación aplicada, control tecnológico y mejora continua de procesos para desarrollar soluciones que contribuyen a una alimentación segura y de calidad.",
+    "tag": "Innovación (I+D+i)",
+    "title": "Desarrollo continuo en la industria del maní"
+  },
+  "mercados": {
+    "cta": "Conocé nuestros mercados",
+    "map": "Mapa de los más de 30 países a los que exporta Servagrop",
+    "tag": "Escala y exportación",
+    "title": "Más de<br>30 países en<br>los 5 continentes"
+  },
+  "modelo": {
+    "card1": {
+      "alt": "Siembra de maní al atardecer",
+      "label": "Producción agrícola supervisada"
+    },
+    "card2": {
+      "alt": "Operaria en línea de procesamiento",
+      "label": "Procesamiento industrial"
+    },
+    "card3": {
+      "alt": "Control de calidad en tostadora",
+      "label": "Control de calidad y certificaciones"
+    },
+    "card4": {
+      "alt": "Camión en planta de acopio",
+      "label": "Logística y exportación"
+    },
+    "card5": {
+      "alt": "Autoelevador con big bags en depósito",
+      "label": "Comercialización internacional"
+    },
+    "cta": "Descubrí nuestro modelo integrado",
+    "dots": "Etapas del modelo",
+    "stage1": "Etapa 1",
+    "stage2": "Etapa 2",
+    "stage3": "Etapa 3",
+    "stage4": "Etapa 4",
+    "stage5": "Etapa 5",
+    "tag": "Modelo integrado",
+    "title": "Un modelo integrado,<br>de la semilla al mercado"
+  },
+  "nav": {
+    "comercializacion": {
+      "mercados": "Mercados y logística",
+      "oddis": "Oddi’s",
+      "productos": "Nuestros productos",
+      "title": "Comercialización"
+    },
+    "contacto": "Contacto",
+    "mas": {
+      "title": "Más"
+    },
+    "prensa": "Sala de prensa",
+    "produccion": {
+      "agro": "Agro",
+      "elaboracion": "Elaboración",
+      "industria": "Industria",
+      "title": "Producción"
+    },
+    "servagrop": {
+      "empresa": "La empresa",
+      "mani": "El maní",
+      "noticias": "Noticias",
+      "title": "Servagrop"
+    },
+    "sustentabilidad": "Sustentabilidad",
+    "trabajo": "Trabajá con nosotros"
+  },
+  "noticias": {
+    "cta": "Visitá nuestras noticias",
+    "item1": {
+      "alt": "Pasta de maní en producción"
+    },
+    "item2": {
+      "alt": "Maní en caja"
+    },
+    "item3": {
+      "alt": "Lote de maní en crecimiento"
+    },
+    "more": "LEER MÁS",
+    "placeholder": {
+      "date": "[Fecha]",
+      "excerpt": "Bajada de la nota. Se completa automáticamente con las últimas publicaciones.",
+      "title1": "[Título de la noticia 1]",
+      "title2": "[Título de la noticia 2]",
+      "title3": "[Título de la noticia 3]"
+    },
+    "title": "Noticias recientes"
+  },
+  "oddis": {
+    "cta": "Conocé Oddi’s Nuts",
+    "label": "Frascos de pasta de maní Oddi's",
+    "title": "Oddi’s Nuts, elaborado en nuestra planta de Hernando."
+  },
+  "origen": {
+    "card1": {
+      "alt": "Hojas de maní",
+      "title": "Siembras asociadas"
+    },
+    "card2": {
+      "alt": "Técnico en depósito de big bags",
+      "title": "Asistencia técnica"
+    },
+    "card3": {
+      "alt": "Lote de maní",
+      "title": "Rotación de cultivos"
+    },
+    "card4": {
+      "alt": "Camión en planta",
+      "title": "Destino comercial asegurado"
+    },
+    "cta": "Descubrí nuestro proceso productivo",
+    "cta2": "Producí con nosotros",
+    "intro": "Desarrollamos esquemas de producción de maní junto a productores, integrando planificación técnica, seguimiento preciso y respaldo industrial para garantizar calidad y previsibilidad en toda la cadena.",
+    "tag": "Producción en origen",
+    "title": "Producción de maní en Argentina con planificación agronómica"
+  },
+  "productos": {
+    "blanch": {
+      "alt": "Maní blancheado en bowl",
+      "label": "Maní blancheado"
+    },
+    "crudo": {
+      "alt": "Maní crudo en bowl",
+      "label": "Maní crudo"
+    },
+    "cta": "Explorá nuestros productos",
+    "frito": {
+      "alt": "Maní frito en bowl",
+      "label": "Maní frito"
+    },
+    "grana": {
+      "alt": "Grana de maní en bowl",
+      "label": "Grana de maní"
+    },
+    "intro": "Ofrecemos maní industrial en distintos formatos, adaptados a los requerimientos de clientes nacionales e internacionales.",
+    "manteca": {
+      "alt": "Frasco de manteca de maní",
+      "label": "Manteca de maní"
+    },
+    "pasta": {
+      "alt": "Frasco de pasta de maní",
+      "label": "Pasta de maní"
+    },
+    "tag": "Nuestros productos",
+    "title": "Soluciones industriales<br>en maní",
+    "tostado": {
+      "alt": "Maní tostado en bowl",
+      "label": "Maní tostado"
+    }
+  },
+  "sustentabilidad": {
+    "cta": "Descubrí nuestro compromiso",
+    "item1": "Rotación de cultivos y agricultura regenerativa",
+    "item2": "Energía de biomasa (cáscara de maní)",
+    "item3": "Manejo de nutrientes 4R",
+    "item4": "Medición de huella de carbono",
+    "tag": "Sustentabilidad integrada",
+    "title": "Producción responsable y sustentable en cada etapa"
+  },
+  "agro": {
+    "hero": {
+      "title": "Producción de maní en origen con planificación agraria",
+      "text": "Desarrollamos esquemas de siembra de maní junto a productores: integramos planificación técnica, seguimiento preciso y respaldo industrial para garantizar calidad y previsibilidad en toda la cadena productiva.",
+      "video": "Manos en la tierra y semilla de maní en el surco"
+    },
+    "ejes": {
+      "tag": "¿Cómo trabajamos<br> con productores de maní?",
+      "title": "Nuestro trabajo se apoya en cuatro ejes fundamentales",
+      "1": {
+        "alt": "Planta de maní en crecimiento",
+        "title": "Siembras asociadas",
+        "text": "Producimos en campos propios y arrendados, desarrollando un esquema de siembra en conjunto, bajo una planificación técnica estratégica e integral."
+      },
+      "2": {
+        "alt": "Ingeniero agrónomo en depósito de maní",
+        "title": "Asistencia técnica",
+        "text": "Equipos de ingenieros agrónomos acompañan cada campaña, desde la planificación hasta la cosecha."
+      },
+      "3": {
+        "alt": "Lote de maní al atardecer",
+        "title": "Rotación de cultivos",
+        "text": "Es una práctica central de nuestro sistema productivo: cuidamos la calidad del suelo y sostenemos la eficiencia a lo largo del tiempo."
+      },
+      "4": {
+        "alt": "Camión en planta de acopio",
+        "title": "Destino comercial asegurado",
+        "text": "El maní se integra a la cadena logística: plantas de selección propias, blancheado, tostado y elaboración. Además contamos con la capacidad de acopiar 140.000 toneladas de maní."
+      }
+    },
+    "semilla": {
+      "tag": "Semilla como origen de la calidad",
+      "title": "La calidad del producto final empieza en la semilla",
+      "p1": "La excelencia comienza con semillas propias y continúa con la elección de los mejores suelos para garantizar la mayor eficiencia. Trabajamos con variedades seleccionadas por su rendimiento, su sanidad y su comportamiento industrial.",
+      "p2": "La elección y el manejo de la semilla determinan la uniformidad, la estabilidad y la calidad en todas las etapas del proceso.",
+      "video": "Maníes con cáscara y granos girando lentamente"
+    },
+    "etapas": {
+      "tag": "De la siembra a la cosecha, con recursos propios",
+      "title": "Tres etapas, con equipos y maquinaria de la propia compañía",
+      "1": {
+        "alt": "Tractor sembrando al atardecer",
+        "title": "Siembra",
+        "text": "Se realiza, junto con el cuidado de las sementeras, con maquinaria propia en campos de la pampa húmeda argentina."
+      },
+      "2": {
+        "alt": "Ingenieros agrónomos recorriendo un lote",
+        "title": "Supervisión",
+        "text": "Los plantíos son controlados por ingenieros agrónomos de Servagrop."
+      },
+      "3": {
+        "alt": "Cosecha de maní con maquinaria propia",
+        "title": "Cosecha",
+        "text": "Se lleva a cabo con maquinaria de última tecnología, a cargo de técnicos e ingenieros mecánicos especializados."
+      }
+    },
+    "asistencia": {
+      "alt": "Técnicos de Servagrop midiendo la siembra en el campo al atardecer",
+      "tag": "Asistencia técnica",
+      "title": "Acompañamos cada etapa del cultivo",
+      "p1": "Nuestro equipo de ingenieros agrónomos acompaña cada temporada, desde la planificación de la siembra hasta la cosecha. Evaluamos de manera permanente las condiciones del suelo, el clima y la evolución del cultivo para garantizar una producción de calidad.",
+      "p2": "Este seguimiento nos permite tomar decisiones en tiempo real, optimizando el rendimiento y asegurando la calidad de nuestros productos en origen."
+    },
+    "zona": {
+      "alt": "Mapa de Argentina con las 6 provincias donde produce Servagrop",
+      "tag": "Zona productiva",
+      "title": "Región manisera",
+      "text": "El área de cultivo se centra en la cuenca manisera argentina. Servagrop tiene presencia productiva en 6 provincias:"
+    },
+    "traza": {
+      "tag": "Trazabilidad en origen",
+      "title": "Identificamos y monitoreamos desde la siembra",
+      "text": "Identificamos y monitoreamos cada lote desde la siembra hasta el producto final, registrando todas las etapas del proceso productivo. De esta manera, aseguramos el cumplimiento de los requisitos técnicos, sanitarios y comerciales de los exigentes mercados internacionales.",
+      "alt": "Surco de siembra con semillas de maní ubicadas una a una"
+    },
+    "bpa": {
+      "alt": "Lote de maní en crecimiento",
+      "tag": "Buenas prácticas agrícolas",
+      "title": "Producimos con responsabilidad y visión a futuro",
+      "p1": "Implementamos buenas prácticas agrícolas que combinan la eficiencia productiva con el cuidado del entorno. A través de la rotación de cultivos, el manejo responsable de insumos y la aplicación de técnicas preservamos la calidad del suelo y los recursos naturales. De esta forma, buscamos garantizar una producción eficiente, consistente y sostenible en el tiempo.",
+      "p2": "Conocé más sobre nuestras prácticas de agricultura regenerativa y cultivos de cobertura:",
+      "cta": "Ingresá a Sustentabilidad"
+    },
+    "cert": {
+      "tag": "Certificaciones de campo",
+      "title": "Trabajamos bajo estándares internacionales",
+      "text": "En Servagrop desarrollamos nuestra producción agrícola siguiendo los protocolos de FSA (Farm Sustainability Assessment), que promueven buenas prácticas de agricultura sostenible. De esta manera, validamos nuestros procesos desde el origen y reafirmamos nuestro compromiso con la calidad, la seguridad y la trazabilidad.",
+      "cta": "Conocé nuestras certificaciones",
+      "video": "Sembradoras trabajando en el lote, vista aérea"
+    },
+    "form": {
+      "label": "Formulario de contacto",
+      "tag": "Contacto agro",
+      "title": "Hablemos de tu próxima campaña",
+      "intro": "Completá el formulario y nuestro equipo especializado se va a comunicar con vos para responder tu consulta.",
+      "nombre": "Nombre y apellido",
+      "empresa": "Empresa",
+      "telefono": "Teléfono",
+      "email": "Email",
+      "pais": "País",
+      "provincia": "Provincia",
+      "localidad": "Localidad",
+      "producto": "Tipo de producto",
+      "elegir": "Seleccioná un producto",
+      "mensaje": "Mensaje",
+      "captcha": "No soy un robot",
+      "enviar": "Enviar formulario",
+      "ok": "¡Gracias! Recibimos tu consulta y te vamos a contactar a la brevedad.",
+      "prod": {
+        "blancheado": "Blancheado",
+        "crudo": "Crudo",
+        "frito_sin_piel": "Frito sin piel",
+        "mani_grana": "Maní grana",
+        "pasta_de_mani": "Pasta de maní",
+        "tostado": "Tostado",
+        "otro": "Otro"
+      }
+    }
+  },
+  "seo": {
+    "home": {
+      "title": "Servagrop | Especialistas en maní industrial",
+      "description": "Servagrop: especialistas en maní industrial. Del campo argentino al mundo, con producción supervisada, procesamiento industrial, calidad certificada y exportación a más de 30 países.",
+      "keywords": ""
+    },
+    "agro": {
+      "title": "Producción de maní en origen | Servagrop",
+      "description": "Siembras asociadas, asistencia técnica y trazabilidad desde el campo. Conocé cómo Servagrop produce maní junto a productores en 6 provincias argentinas.",
+      "keywords": "producción de maní, siembra de maní, agro maní, productores de maní"
+    },
+    "industria": {
+      "title": "Procesamiento industrial de maní en Argentina | Servagrop",
+      "description": "Plantas de selección, blancheado y tostado de maní en Hernando. Conocé la capacidad instalada, los procesos de control y las certificaciones de Servagrop.",
+      "keywords": "planta procesadora de maní, selección de maní, blancheado de maní"
+    }
+  }
+}
